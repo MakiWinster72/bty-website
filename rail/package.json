@@ -1,0 +1,30 @@
+{
+  "name": "rail",
+  "version": "1.0.0",
+  "description": "夏日鉄道 · A real-time WebGL railway journey along the fictional Shiomi coast",
+  "private": true,
+  "scripts": {
+    "test": "npm run check",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "check": "node scripts/check.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/noto-serif-jp": "^5.3.2",
+    "gsap": "^3.15.1",
+    "lucide": "^1.91.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "playwright": "^1.66.0",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}

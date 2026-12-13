@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#061119" />
+    <title>Amaya — City after rain</title>
+  </head>
+  <body>
+    <canvas id="view" aria-label="Explore Amaya in 3D"></canvas>
+    <main>
+      <article id="radio" role="status" hidden>
+        <strong></strong>
+        <div></div>
+      </article>
+      <header>
+        <div id="brand">
+          <svg viewBox="0 0 48 32" fill="currentColor">
+            <path d="M0 31 17 1h8L8 31zm13 0L30 1l17 30H29l-4-7h10l-5-9-9 16z" /></svg
+          >AMAYA
+        </div>
+        <div id="time"><span id="weather"></span><time>02:17</time></div>
+        <nav>
+          <button id="audio" aria-label="Enable sound"></button
+          ><button id="settings" aria-label="Settings"></button
+          ><button id="full" aria-label="Fullscreen"></button>
+        </nav>
+      </header>
+      <footer>
+        <section>
+          <small><i></i>DISTRICT <b id="num">01</b></small>
+          <h1>Tide Market</h1>
+          <div id="switch">
+            <button id="prev" aria-label="Previous district"></button
+            ><button id="next" aria-label="Next district"></button>
+            <div id="tracks"></div>
+          </div>
+        </section>
+        <div id="help">
+          <span id="look"></span><span class="desktop">Drag to look</span
+          ><span class="touch">Swipe to look</span>
+          <div class="keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></div>
+          <span class="desktop">Move</span> <button id="guide" aria-label="Controls">Controls</button>
+        </div>
+      </footer>
+      <aside id="panel" hidden>
+        <button id="close" aria-label="Close"></button>
+        <div id="preferences">
+          <h2>Atmosphere</h2>
+          <label>Rain <output>65%</output></label
+          ><input id="rain" aria-label="Rain intensity" type="range" value="65" /> <label>Light</label>
+          <div class="options" id="light"><button class="active">Night</button><button>Dawn</button></div>
+          <label>Graphics</label>
+          <div class="options" id="quality">
+            <button>Eco</button><button class="active">Auto</button><button>High</button>
+          </div>
+          <button class="action" id="photo">Save photograph</button>
+        </div>
+        <div id="instructions">
+          <h2>Controls</h2>
+          <div class="desktop">
+            <p>Look around <span>Drag</span></p>
+            <p>Move <span>W A S D</span></p>
+            <p>Rise / descend <span>E / Q</span></p>
+            <p>Travel faster <span>Shift</span></p>
+            <p>Change district <span>← &nbsp; →</span></p>
+            <p>Local broadcast <span>F</span></p>
+            <p>Reset view <span>R</span></p>
+            <p>Save photograph <span>P</span></p>
+            <p>Hide / show interface <span>H</span></p>
+          </div>
+          <div class="touch">
+            Drag on the left to move and on the right to look around. Use the arrows to fly up and down. Tap a
+            landmark for a local broadcast. Double tap the city to hide or restore controls.
+          </div>
+          <button id="broadcast" class="action">Local broadcast</button
+          ><button id="reset" class="action">Return to viewpoint</button>
+        </div>
+      </aside>
+      <div id="stick"></div>
+      <div id="fly">
+        <button id="up" aria-label="Ascend"></button><button id="down" aria-label="Descend"></button>
+      </div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

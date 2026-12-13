@@ -1,0 +1,22 @@
+{
+  "name": "stillroom",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "dev": "vite",
+    "preview": "vite preview",
+    "portable": "node scripts/portable.mjs",
+    "test": "npm run build && node tests/flows.mjs"
+  },
+  "dependencies": {
+    "lucide": "1.91.0",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.187.0",
+    "playwright": "1.62.1",
+    "typescript": "^5.9.3",
+    "vite": "8.4.2"
+  }
+}

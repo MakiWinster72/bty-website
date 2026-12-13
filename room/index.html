@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#17120e" />
+    <title>Stillroom — Tokyo</title>
+    <link rel="icon" type="image/svg+xml" href="/mark.svg" />
+    <link rel="preload" as="image" href="/room.webp" />
+  </head>
+  <body>
+    <main id="app">
+      <div id="scene">
+        <div id="plate"><canvas id="picture"></canvas><canvas id="life"></canvas></div>
+        <div id="walk"></div>
+      </div>
+      <div id="vignette"></div>
+      <div id="ui">
+        <div id="objects"></div>
+        <header>
+          <button id="home" aria-label="Return to room"><img src="/mark.svg" alt="" />Stillroom</button>
+          <div class="cluster">
+            <button id="env" class="glass">
+              <span id="weather"></span><time></time><i></i><span id="period"></span
+              ><b data-i="ChevronDown"></b>
+            </button>
+            <button id="sound" class="circle glass" aria-label="Turn sound on" data-tip="Sound on"></button>
+            <button id="full" class="circle glass" aria-label="Fullscreen" data-tip="Fullscreen">
+              <b data-i="Maximize"></b>
+            </button>
+          </div>
+        </header>
+        <div id="maptools"></div>
+        <div id="playing"></div>
+        <footer>
+          <div class="modes glass">
+            <button id="three"><b data-i="Box"></b>3D</button
+            ><button id="two"><b data-i="Layers"></b>2D</button>
+          </div>
+          <div id="hint"></div>
+          <div class="cluster">
+            <button id="marks" class="circle glass" data-tip="Hotspots" aria-label="Hotspots">
+              <b data-i="ScanEye"></b>
+            </button>
+            <button id="photo" class="circle glass" data-tip="Photo mode" aria-label="Photo mode">
+              <b data-i="Camera"></b>
+            </button>
+            <button id="help" class="circle glass" data-tip="Room guide" aria-label="Room guide">
+              <b data-i="CircleHelp"></b>
+            </button>
+          </div>
+        </footer>
+        <div id="joystick"><div></div></div>
+        <div id="toast" role="status"></div>
+        <div id="panels"></div>
+      </div>
+      <div id="flash"></div>
+      <div id="fade"></div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

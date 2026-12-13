@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#166496" />
+    <title>夏日鉄道 · Summer Railway</title>
+  </head>
+  <body>
+    <canvas
+      id="view"
+      aria-label="汐见海岸铁路三维世界，拖动环顾，滚轮推近"
+    ></canvas>
+    <div id="fade"></div>
+    <main hidden>
+      <header>
+        <div class="brand">
+          <svg
+            viewBox="0 0 48 48"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M19 9l-5-6h20l-5 6M13 34l-6 10m28-10 6 10M11 40h26" />
+            <rect x="8" y="9" width="32" height="26" rx="6" />
+            <path d="M8 24h32M24 10v14" />
+            <circle cx="15" cy="29.5" r="1.3" fill="currentColor" />
+            <circle cx="33" cy="29.5" r="1.3" fill="currentColor" />
+          </svg>
+          <div lang="ja">夏日鉄道<small>SUMMER RAILWAY</small></div>
+        </div>
+        <div class="tools">
+          <button id="sound" title="声音 (M)">
+            <i></i><i></i><i></i><i></i><i></i><span>声音关闭</span></button
+          ><button id="expand" title="全屏 (F)"></button>
+        </div>
+      </header>
+      <footer>
+        <section>
+          <button id="chapter" title="切换机位">
+            <span class="count"><b>01</b><em></em>05</span
+            ><span class="name" lang="ja">汐見海岸</span
+            ><small id="en">SHIOMI COAST</small>
+          </button>
+        </section>
+        <nav>
+          <button id="prev" title="上一机位 (←)"></button
+          ><button id="play" title="暂停 / 自动运镜 (空格)"></button
+          ><button id="next" title="下一机位 (→)"></button>
+        </nav>
+        <div class="tools">
+          <button id="fly" title="自由探索 (G)"></button
+          ><button id="settings" title="环境与画质"></button
+          ><button id="photo" title="保存截图 (P)"></button
+          ><button id="hide" title="隐藏界面 (H)"></button>
+        </div>
+      </footer>
+      <aside id="panel" hidden></aside>
+      <aside id="stations" hidden></aside>
+      <div id="tip" role="status"></div>
+      <div id="joystick" hidden><i></i></div>
+    </main>
+    <article hidden>
+      <h1>夏日鉄道</h1>
+      <p>
+        此旅程需要 WebGL 2。请开启浏览器硬件加速，或换用支持 WebGL 2
+        的设备后刷新。
+      </p>
+    </article>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
